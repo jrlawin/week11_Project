@@ -79,7 +79,7 @@ public class ProjectsApp {
 	  Integer projectId = getIntInput("Enter a project ID to delete");
 	  
 	  projectService.deleteProject(projectId);
-	  System.out.println("You have successfully created project: " + curProject);
+	  System.out.println("Project " + projectId + " was deleted successfully.");
 	  
 	  if(Objects.nonNull(curProject) && curProject.getProjectId().equals(projectId)) {
 		  curProject = null;
